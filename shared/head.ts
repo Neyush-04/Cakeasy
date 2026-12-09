@@ -3,6 +3,7 @@ import {
   DEFAULT_OG_IMAGE, GA4_ID_PATTERN, META_PIXEL_PATTERN, SITE_NAME, SITE_ORIGIN, VERIFICATION_TOKEN_PATTERN,
   AREAS_SERVED, GEO, OPENING_HOURS, absoluteUrl, type MarketingSettings, type PublicRuntime, type RouteSeo, type SeoRecord, type SiteSettings,
 } from './site.js';
+import { CAKE_CATEGORY_DATA, categoryPath } from '../src/data/categoryData.js';
 
 export type PageKind = 'public' | 'landing' | 'admin' | 'not-found';
 
@@ -56,6 +57,7 @@ export function businessJsonLd(site: SiteSettings): Record<string, unknown> {
     '@type': 'Bakery',
     '@id': `${SITE_ORIGIN}/#bakery`,
     name: SITE_NAME,
+    alternateName: ['Cakeasy by Neha Chaudhary', 'Cakeasy Cake Boutique'],
     description: 'Premium cake boutique by Neha Chaudhary: bespoke wedding and designer cakes, plus birthday, bento and other celebration cakes. All cakes are eggless by default.',
     url: `${SITE_ORIGIN}/`,
     image: absoluteUrl(DEFAULT_OG_IMAGE),
@@ -76,6 +78,14 @@ export function businessJsonLd(site: SiteSettings): Record<string, unknown> {
     openingHoursSpecification: OPENING_HOURS.map((slot) => ({ '@type': 'OpeningHoursSpecification', dayOfWeek: slot.dayCodes.map((day) => `https://schema.org/${day}`), opens: slot.opens, closes: slot.closes })),
     hasMap: site.googleBusinessUrl || undefined,
     knowsAbout: ['Wedding cakes', 'Engagement cakes', 'Anniversary cakes', 'Designer cakes', 'Birthday cakes', 'Bento cakes', 'Eggless cakes'],
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: 'Cakeasy cakes and desserts',
+      itemListElement: (Object.keys(CAKE_CATEGORY_DATA) as (keyof typeof CAKE_CATEGORY_DATA)[]).map((slug) => ({
+        '@type': 'Offer',
+        itemOffered: { '@type': 'Service', name: `Eggless ${CAKE_CATEGORY_DATA[slug].navLabel.toLowerCase()}`, url: absoluteUrl(categoryPath(slug)) },
+      })),
+    },
     servesCuisine: 'Cakes & Desserts',
     priceRange: '₹₹',
     sameAs,

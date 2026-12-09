@@ -71,6 +71,13 @@ export const CAKE_CATEGORY_DATA: Record<CakeCategorySlug, CakeCategoryConfig> = 
 
 export const PRIMARY_CATEGORIES: CakeCategorySlug[] = ['wedding', 'designer', 'engagement', 'anniversary', 'birthday', 'bento'];
 
+// The page's h1: what it is and where, for search. The poetic title stays as the display line.
+export function categoryHeading(config: CakeCategoryConfig): string {
+  return `${config.navLabel} in Greater Noida`;
+}
+
+export const CATEGORY_FACTS = ['100% eggless', 'Made to order in Greater Noida', 'Serving Noida & Delhi NCR'];
+
 // Wedding is the flagship collection and lives at /weddings; the rest at /cakes/<slug>.
 export function categoryPath(slug: string): string {
   return slug === 'wedding' ? '/weddings' : `/cakes/${slug}`;

@@ -41,8 +41,8 @@ export default function HomeView({ setCurrentTab, settings }: HomeViewProps) {
       <section className="relative overflow-hidden rounded-[38px] bg-[#251B21] text-white">
         <div className="grid grid-cols-1 lg:grid-cols-12 lg:min-h-[620px]">
           <div className="order-2 flex flex-col justify-center space-y-8 p-8 sm:p-12 lg:order-1 lg:col-span-5 lg:p-16">
-            <span className="text-xs font-bold uppercase tracking-[0.22em] text-[#F5C178]">Cakeasy by Neha Chaudhary</span>
-            <h1 className="font-serif text-5xl font-bold leading-[1.04] sm:text-6xl">Bespoke cakes designed around your celebration.</h1>
+            <h1 className="text-xs font-bold uppercase tracking-[0.22em] text-[#F5C178]">Cakeasy by Neha Chaudhary · Greater Noida</h1>
+            <p className="font-serif text-5xl font-bold leading-[1.04] sm:text-6xl">Bespoke cakes designed around your celebration.</p>
             <p className="max-w-xl text-base leading-8 text-white/70">From wedding decor and outfits to birthdays, milestones and personal stories, Cakeasy creates cakes that are designed uniquely for your occasion.</p>
             <div className="flex flex-col gap-3 sm:flex-row"><Link to="/catalog" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#D63384] px-6 py-4 text-xs font-bold uppercase tracking-wider hover:bg-[#B02266]">Explore our cakes <ArrowRight className="h-4 w-4" /></Link><Link to="/consultation" className="inline-flex items-center justify-center gap-2 rounded-full border border-white/25 bg-white/5 px-6 py-4 text-xs font-bold uppercase tracking-wider text-white hover:bg-white/10">Book a consultation</Link></div>
             <div className="flex flex-wrap gap-x-6 gap-y-2 text-[10px] font-bold uppercase tracking-wider text-white/45"><Link to="/eggless-cakes" className="hover:text-white">100% eggless</Link><span>Lucknow roots</span><span>Greater Noida boutique</span><span>Delhi NCR service</span></div>

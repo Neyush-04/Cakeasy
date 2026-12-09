@@ -154,20 +154,20 @@ export const PUBLIC_ROUTES: RouteSeo[] = [
   },
   {
     path: '/cakes/cupcakes',
-    title: 'Cupcakes | Cakeasy',
-    description: 'Giftable cupcake boxes for birthdays, office celebrations, dessert tables and wedding favours, finished to match the occasion.',
+    title: 'Eggless Cupcakes in Greater Noida · Cakeasy',
+    description: 'Giftable eggless cupcake boxes from Cakeasy in Greater Noida, for birthdays, office celebrations, dessert tables and wedding favours. Order on WhatsApp.',
     index: true, changefreq: 'monthly', priority: 0.5,
   },
   {
     path: '/cakes/pastries',
-    title: 'Pastries | Cakeasy',
-    description: 'A supporting range for repeat orders, gifting and everyday celebrations. Elegant, fresh and easy to order through WhatsApp.',
+    title: 'Eggless Pastries in Greater Noida · Cakeasy',
+    description: 'Eggless pastries and cake jars from Cakeasy in Greater Noida, for gifting, office orders and everyday celebrations. Easy to order on WhatsApp.',
     index: true, changefreq: 'monthly', priority: 0.5,
   },
   {
     path: '/cakes/dessert-boxes',
-    title: 'Dessert Boxes | Cakeasy',
-    description: 'Dessert boxes and cake pairings for intimate gatherings, return gifts, corporate celebrations and thoughtful surprises.',
+    title: 'Dessert Boxes in Greater Noida, 100% Eggless · Cakeasy',
+    description: 'Eggless dessert boxes from Cakeasy in Greater Noida: return gifts, corporate gifting, cake and cupcake pairings and surprises. Order on WhatsApp.',
     index: true, changefreq: 'monthly', priority: 0.5,
   },
   {

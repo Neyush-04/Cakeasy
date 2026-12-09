@@ -6,7 +6,7 @@ import { escapeHtml } from '../../shared/head.js';
 import { LANDING_PAGES, type LandingPage } from '../../shared/landing.js';
 import { findRoute, hoursText, type SiteSettings } from '../../shared/site.js';
 import { GALLERY_CATEGORY_LABELS, type PublicContent } from '../../shared/content.js';
-import { CAKE_CATEGORY_DATA, PRIMARY_CATEGORIES, categoryPath, type CakeCategorySlug } from '../../src/data/categoryData.js';
+import { CAKE_CATEGORY_DATA, CATEGORY_FACTS, PRIMARY_CATEGORIES, categoryHeading, categoryPath, type CakeCategorySlug } from '../../src/data/categoryData.js';
 import { ALL_PRODUCTS, ARCHIVE_CATEGORY_BY_ID, INSTAGRAM_POSTS, MEET_THE_TEAM } from '../../src/data.js';
 
 const e = escapeHtml;
@@ -66,8 +66,8 @@ function categoryLinks(slugs: CakeCategorySlug[]) {
 function home(content: PublicContent) {
   const featured = galleryOf(content).filter((item) => item.featured).slice(0, 6);
   return [
-    `<p class="text-xs font-bold uppercase tracking-widest text-[#D63384]">Cakeasy by Neha Chaudhary</p>`,
-    `<h1 class="mt-2 font-serif text-4xl font-bold">Bespoke cakes designed around your celebration.</h1>`,
+    `<h1 class="text-xs font-bold uppercase tracking-widest text-[#D63384]">Cakeasy by Neha Chaudhary · Greater Noida</h1>`,
+    `<p class="mt-2 font-serif text-4xl font-bold">Bespoke cakes designed around your celebration.</p>`,
     p('From wedding decor and outfits to birthdays, milestones and personal stories, Cakeasy creates cakes that are designed uniquely for your occasion.'),
     p('Cakeasy is Neha Chaudhary’s premium cake boutique in Greater Noida, serving Delhi NCR. Every cake is 100% eggless by default.'),
     h2('Choose the kind of celebration you are designing'),
@@ -83,10 +83,10 @@ function category(slug: CakeCategorySlug, content: PublicContent) {
   const config = CAKE_CATEGORY_DATA[slug];
   const work = galleryOf(content).filter((item) => item.category.toLowerCase() === config.navLabel.split(' ')[0].toLowerCase()).slice(0, 6);
   return [
-    `<p class="text-xs font-bold uppercase tracking-widest text-[#D63384]">${e(config.eyebrow)}</p>`,
-    `<h1 class="mt-2 font-serif text-4xl font-bold">${e(config.title)}</h1>`,
+    `<h1 class="text-xs font-bold uppercase tracking-widest text-[#D63384]">${e(categoryHeading(config))}</h1>`,
+    `<p class="mt-2 font-serif text-4xl font-bold">${e(config.title)}</p>`,
     p(config.description),
-    p('Every Cakeasy cake is eggless by default.'),
+    list(CATEGORY_FACTS.map((fact) => `<li>${e(fact)}</li>`)),
     h2('What belongs here'),
     list(config.styles.map((style) => `<li>${e(style)}</li>`)),
     p(config.note),

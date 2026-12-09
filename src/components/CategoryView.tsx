@@ -1,7 +1,7 @@
 import React from 'react';
 import { ArrowRight, Check, MessageCircle, Sparkles } from 'lucide-react';
 import { Link } from 'react-router-dom';
-import { CakeCategoryConfig } from '../data/categoryData';
+import { CATEGORY_FACTS, CakeCategoryConfig, categoryHeading } from '../data/categoryData';
 import { whatsappUrl } from '../lib/whatsapp';
 import { trackWhatsAppClick } from '../lib/analytics';
 
@@ -12,9 +12,10 @@ export default function CategoryView({ config, setCurrentTab }: CategoryViewProp
     <div className="space-y-20 pb-20 animate-fadeIn">
       <section className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
         <div className="space-y-7 lg:col-span-5">
-          <span className="text-xs font-bold uppercase tracking-[0.22em] text-[#D63384]">{config.eyebrow}</span>
-          <h1 className="font-serif text-5xl font-bold leading-[1.05] text-[#251B21] sm:text-6xl">{config.title}</h1>
+          <h1 className="text-xs font-bold uppercase tracking-[0.22em] text-[#D63384]">{categoryHeading(config)}</h1>
+          <p className="font-serif text-5xl font-bold leading-[1.05] text-[#251B21] sm:text-6xl">{config.title}</p>
           <p className="max-w-xl text-base leading-8 text-gray-600">{config.description}</p>
+          <ul className="flex flex-wrap gap-2">{CATEGORY_FACTS.map((fact) => <li key={fact} className="rounded-full border border-[#F0D6DF] bg-[#FFF8FA] px-3 py-1 text-[11px] font-semibold text-[#8A3B5B]">{fact}</li>)}</ul>
           <div className="flex flex-col gap-3 sm:flex-row">
             <Link to="/consultation" className="inline-flex items-center justify-center gap-2 rounded-full bg-[#D63384] px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-white hover:bg-[#B02266]">Book a consultation <ArrowRight className="h-4 w-4" /></Link>
             <a href={whatsappUrl()} onClick={() => trackWhatsAppClick('category')} target="_blank" rel="noreferrer" className="inline-flex items-center justify-center gap-2 rounded-full border border-[#F0B7C9] px-6 py-3.5 text-xs font-bold uppercase tracking-wider text-[#D63384] hover:bg-[#FFF5F8]"><MessageCircle className="h-4 w-4" /> Chat on WhatsApp</a>
