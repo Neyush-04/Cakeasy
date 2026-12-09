@@ -98,7 +98,7 @@ export const OPENING_HOURS: { days: string; dayCodes: string[]; opens: string; c
 ];
 export const CLOSED_DAYS = 'Sunday';
 export const GEO = { latitude: 28.4484242, longitude: 77.5122827 };
-export const AREAS_SERVED = ['Greater Noida', 'Noida', 'Delhi NCR'];
+export const AREAS_SERVED = ['Greater Noida', 'Greater Noida West', 'Noida', 'Delhi NCR'];
 
 export function hoursText(): string {
   const fmt = (time: string) => {
@@ -209,7 +209,7 @@ export const PUBLIC_ROUTES: RouteSeo[] = [
   {
     path: '/custom-cakes-greater-noida',
     title: 'Custom Cakes in Greater Noida | Cakeasy Cake Boutique',
-    description: 'Premium custom cakes in Greater Noida by Neha Chaudhary: wedding, designer, birthday and bento cakes, all eggless. Serving Noida and Delhi NCR.',
+    description: 'Premium custom cakes in Greater Noida by Neha Chaudhary: wedding, designer, birthday and bento cakes, all eggless. Serving Greater Noida West, Noida and Delhi NCR.',
     index: true, changefreq: 'monthly', priority: 0.9,
   },
   {

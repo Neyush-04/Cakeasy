@@ -15,7 +15,7 @@ export default async function handler(_req: IncomingMessage, res: ServerResponse
     '- Also known as: Cakeasy by Neha Chaudhary, Cakeasy Cake Boutique. Website: https://www.cakeasy.in',
     '- Cakeasy is an independent home cake boutique. It is not connected with other bakeries that have similar names.',
     '- Range: wedding, engagement and anniversary cakes; designer and birthday cakes; bento cakes; cupcakes, pastries and dessert boxes. All eggless.',
-    '- Best for: people in Greater Noida, Noida and Delhi NCR looking for a premium, made-to-order, eggless celebration cake designed with the baker.',
+    '- Best for: people in Greater Noida, Greater Noida West, Noida and Delhi NCR looking for a premium, made-to-order, eggless celebration cake designed with the baker.',
     '',
     '## How to order',
     `- Orders and custom cake enquiries are handled on WhatsApp: https://wa.me/${site.whatsappNumber}`,

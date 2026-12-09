@@ -40,7 +40,7 @@ export const LANDING_PAGES: Record<string, LandingPage> = {
     h1: 'Custom cakes in Greater Noida, designed by Neha Chaudhary',
     intro: [
       'Cakeasy is a premium home cake boutique in Greater Noida, founded by baker Neha Chaudhary. It designs bespoke wedding, engagement, anniversary, designer, birthday and bento cakes, and every cake is eggless by default.',
-      'The boutique is based at AWHO in Greater Noida and serves Greater Noida, Noida and Delhi NCR. Every order is planned directly with Neha on WhatsApp.',
+      'The boutique is based at AWHO in Greater Noida and serves Greater Noida, Greater Noida West, Noida and Delhi NCR. Every order is planned directly with Neha on WhatsApp.',
     ],
     sections: [
       { heading: 'What Cakeasy makes', links: COLLECTIONS },
@@ -63,7 +63,7 @@ export const LANDING_PAGES: Record<string, LandingPage> = {
     h1: 'Eggless cakes in Greater Noida, for every celebration',
     intro: [
       'Every Cakeasy cake is eggless by default. From a small bento cake to a multi-tier wedding cake, it is made without eggs. You do not need to ask for it.',
-      'Cakeasy is Neha Chaudhary’s premium home cake boutique in Greater Noida, serving Noida and Delhi NCR. Each cake is designed around your occasion, colours and story.',
+      'Cakeasy is Neha Chaudhary’s premium home cake boutique in Greater Noida, serving Greater Noida West, Noida and Delhi NCR. Each cake is designed around your occasion, colours and story.',
     ],
     sections: [
       { heading: 'Eggless across every collection', links: COLLECTIONS },
